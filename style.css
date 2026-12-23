@@ -1,0 +1,25 @@
+body{margin:0}
+#nx-pricing{--nx-accent:#6d4aff;--nx-bg:#0f0f17;--nx-card:#1a1a27;--nx-text:#f2f2f7;--nx-muted:#a6a6bd;
+  background:var(--nx-bg);color:var(--nx-text);font-family:system-ui,"Segoe UI",Tahoma,sans-serif;padding:32px 16px;line-height:1.6}
+#nx-pricing *{box-sizing:border-box}
+#nx-pricing .nx-wrap{max-width:860px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+#nx-pricing h2,#nx-pricing h3{margin:0 0 8px}
+#nx-pricing .nx-card{background:var(--nx-card);border-radius:16px;padding:20px}
+#nx-pricing .nx-muted{color:var(--nx-muted);font-size:.9rem;margin:6px 0}
+#nx-pricing .nx-bar{height:10px;background:#2c2c40;border-radius:99px;overflow:hidden;margin:10px 0}
+#nx-pricing .nx-fill{height:100%;background:var(--nx-accent);transition:width .3s}
+#nx-pricing button,#nx-pricing .nx-btn{background:var(--nx-accent);color:#fff;border:0;border-radius:10px;padding:10px 16px;font:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+#nx-pricing button:disabled{opacity:.45;cursor:not-allowed}
+#nx-pricing label>span:last-child{white-space:nowrap}
+#nx-pricing label{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #2c2c40;cursor:pointer}
+#nx-pricing .nx-total{font-size:1.5rem;font-weight:700}
+#nx-pricing .nx-packs{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+#nx-pricing #nx-log{display:grid;gap:8px;max-height:320px;overflow:auto;margin-bottom:12px;white-space:pre-wrap}
+#nx-pricing #nx-log p{margin:0;padding:10px 12px;border-radius:12px;background:#2c2c40}
+#nx-pricing #nx-log p.nx-me{background:var(--nx-accent)}
+#nx-pricing #nx-form{display:flex;gap:8px}
+#nx-pricing #nx-input{flex:1;min-width:0;border-radius:10px;border:0;padding:10px;font:inherit}
+#nx-pricing #nx-review-form{display:grid;gap:8px;margin-top:12px}
+#nx-pricing #nx-review-form input,#nx-pricing #nx-review-form select,#nx-pricing #nx-review-form textarea,#nx-pricing #nx-token{border:0;border-radius:10px;padding:10px;font:inherit}
+#nx-pricing #nx-review-form .nx-trap{display:none}
+#nx-pricing article{border-bottom:1px solid #2c2c40;padding:10px 0;overflow-wrap:anywhere}
