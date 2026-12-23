@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نوفيكسا | Novixa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="nx-pricing">
+<div class="nx-wrap">
+  <div class="nx-card">
+    <h2>رصيدك اليومي المجاني</h2>
+    <div><strong id="nx-credits">200</strong> من 200 كريدت</div>
+    <div class="nx-bar"><div class="nx-fill" id="nx-fill"></div></div>
+    <p class="nx-muted">200 كريدت مجاني كل يوم للأدوات السريعة وتصميم الصور بالذكاء الاصطناعي. لما يخلصوا، الخدمة بتبقى مدفوعة (الصورة 25 جنيه). الخدمات الاحترافية الكبرى مدفوعة مباشرة ومش داخلة في الكريدت.</p>
+    <button type="button" id="nx-use"></button>
+    <p class="nx-muted">عداد تجريبي للتوضيح.</p>
+  </div>
+
+  <div class="nx-card">
+    <h3>احسب تكلفة مشروعك</h3>
+    <div id="nx-services"></div>
+    <p id="nx-subtotal" class="nx-muted"></p>
+    <p id="nx-discount" class="nx-muted"></p>
+    <p class="nx-total" id="nx-total" aria-live="polite"></p>
+    <a class="nx-btn" id="nx-order" target="_blank" rel="noopener">اطلب على واتساب</a>
+  </div>
+
+  <div>
+    <h3>باقات جاهزة (خصم 15%)</h3>
+    <div class="nx-packs" id="nx-packs"></div>
+  </div>
+
+  <div class="nx-card">
+    <h3>اسأل مساعد نوفيكسا</h3>
+    <div id="nx-log" aria-live="polite"></div>
+    <form id="nx-form">
+      <input id="nx-input" maxlength="2000" placeholder="اكتب سؤالك هنا" aria-label="رسالتك" required>
+      <button type="submit">ابعت</button>
+    </form>
+  </div>
+
+  <div class="nx-card">
+    <h3>آراء عملائنا</h3>
+    <div id="nx-reviews" aria-live="polite"></div>
+    <form id="nx-review-form">
+      <input name="name" maxlength="40" minlength="2" placeholder="اسمك" aria-label="اسمك" required>
+      <select name="rating" aria-label="تقييمك" required>
+        <option value="">اختار تقييمك</option>
+        <option value="5">★★★★★</option>
+        <option value="4">★★★★</option>
+        <option value="3">★★★</option>
+        <option value="2">★★</option>
+        <option value="1">★</option>
+      </select>
+      <textarea name="text" maxlength="500" minlength="5" rows="3" placeholder="رأيك في الخدمة" aria-label="رأيك" required></textarea>
+      <input name="website" class="nx-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">ابعت رأيك</button>
+      <p class="nx-muted" id="nx-review-status" role="status"></p>
+    </form>
+  </div>
+</div>
+</main>
+<script src="script.js"></script>
+<script src="reviews.js"></script>
+</body>
+</html>
